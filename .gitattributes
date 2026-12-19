@@ -1,0 +1,7 @@
+* text=auto
+*.gd text eol=lf
+*.gdshader text eol=lf
+*.cmd text eol=crlf
+*.png binary
+*.glb binary
+*.py text eol=lf

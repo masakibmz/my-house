@@ -1,0 +1,8 @@
+.godot/
+.local/
+export/
+*.tmp
+*.log
+*.mp4
+.DS_Store
+Thumbs.db
